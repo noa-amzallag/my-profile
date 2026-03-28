@@ -1,0 +1,107 @@
+/*color custome*/
+
+body {
+	background-color: #FFFBF1;
+	color: #FFA6A6;
+	font-family: "Lora", sans-serif;
+	font-size:17px;
+	line-height: 1.6;
+}
+
+h1, h2, h3, h4 {
+	color: #EB4C4C;
+	font-family: "Roboto", serif;
+	line-height: 1.6;
+}
+
+h1{
+	font-size:50px;
+	line-height: 1.6;
+	letter-spacing: 3;
+}
+
+h2{
+	font-size:28px;
+	letter-spacing: 1.5;
+}
+
+h3{
+	font-size:28px;
+}
+
+h4{
+	font-size:28px;
+}
+
+a{
+	text-decoration: none;
+	color: #FF7070;
+	font-family: "Lora", sans-serif;
+	font-size:17px;
+}
+
+a:hover{
+	color: #EB4C4C
+}
+
+/*custom design with class*/
+
+.container{
+	width:700px;
+	margin: 40px auto;
+}
+
+.card-white{
+	background-color: white;
+	padding: 40px;
+	box-shadow: 0px 10px 30px rgba(0,0,0,0.1);
+	border-radius:4px;
+	margin: 20px 0px;
+	text-align: center;
+}
+
+.img-circle{
+	border-radius: 50%;
+	width:100px;
+}
+
+.btn-color{
+	background-color:#FF7070;
+	color:white;
+	padding:12px 16px;
+	border-radius:4px;
+}
+
+.btn-color:hover{
+	background-color:#EB4C4C;
+	color:white;
+}
+
+.list-horizontal{
+	list-style:none;
+	padding-left:0px;
+}
+
+.list-horizontal li{
+	display:inline;
+	padding:10px;
+}
+
+.list-horizontal i{
+	font-size:40px;
+	color:#FF7070;
+}
+.list-horizontal i:hover{
+	color: #EB4C4C;
+}
+
+#introduction p{
+	margin-bottom:40px;
+}
+#introduction img{
+	margin:1px;
+}
+
+
+
+
